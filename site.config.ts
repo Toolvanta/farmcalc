@@ -6,7 +6,7 @@ export const site: SiteConfig = {
   name: "Agriculture Tools",
   tagline: "Free Agriculture Tools tools that run in your browser",
   description: "Agriculture Tools for farmers, dairy and poultry owners: Crop fertilizer calculator, Wheat/rice yield estimator, Irrigation water calculator, Tube well solar size calculator, Livestock feed calculator, Milk yield and profit calculator, Poultry farm profit calculator, Mandi rate tracker, Land lease (theka) calculator, Pesticide mix calculator, Goat/sheep Qurbani weight estimator, Tractor fuel cost calculator, Kitchen garden planner, Fish farm stocking calculator, Seed rate calculator, Animal pregnancy due date, Agri weather planner, Crop calendar for Pakistan, Farm loan installment calculator, Greenhouse cost estimator. Free tools that run in your browser — your files never leave your device.",
-  url: "https://farmcalc.netlify.app",
+  url: "https://toolvanta-farmcalc.netlify.app",
   theme: { accent: "#89ea7b" },
   tools: [
     { slug: "", name: "Crop fertilizer calculator", description: "Crop fertilizer calculator — Urea/DAP per acre. Free, private and works in your browser; nothing is uploaded." },

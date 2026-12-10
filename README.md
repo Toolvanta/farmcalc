@@ -1,4 +1,4 @@
-# Agriculture Tools (farmcalc.netlify.app)
+# Agriculture Tools (toolvanta-farmcalc.netlify.app)
 
 Agriculture Tools is a free, browser-only field reference and calculator set for farmers, dairy and poultry owners in Pakistan: fertilizer bags per acre, seed rate, irrigation hours, feed per animal, broiler batch profit, theka rent and the crop calendar, in maunds and acres where that is how people count. It is written for the farmer with a phone at the edge of the field and for the agri student or extension worker checking a figure. This README is the build prompt: an AI agent handed only this file must be able to finish the site to a high standard.
 
@@ -7,7 +7,7 @@ Agriculture Tools is a free, browser-only field reference and calculator set for
 | Item | Detail |
 |---|---|
 | Folder | `.` (repo root) |
-| Live URL | https://farmcalc.netlify.app |
+| Live URL | https://toolvanta-farmcalc.netlify.app |
 | Category | E. Home, Building & Farm |
 | Sister projects | buildcalc (Construction Calculator), homecalc (Home Interior and Moving), solarcalc (Energy and Solar) |
 | Local dev port | 4204 (`npm run dev`, http://localhost:4204) |
@@ -20,7 +20,7 @@ Agriculture Tools is a free, browser-only field reference and calculator set for
 
 ## 2. Prompt for the AI agent
 
-You are building Agriculture Tools at farmcalc.netlify.app: 20 calculators and references for crops, water, livestock, poultry, fish and farm money, built first for Pakistani farmers. None is finished. Your job is to build all 20, apply the identity in section 5, translate the site into 10 languages and make every page rank.
+You are building Agriculture Tools at toolvanta-farmcalc.netlify.app: 20 calculators and references for crops, water, livestock, poultry, fish and farm money, built first for Pakistani farmers. None is finished. Your job is to build all 20, apply the identity in section 5, translate the site into 10 languages and make every page rank.
 
 The users count in acres, kanals, maunds of 40 kg, 50 kg bags and bori. They know their field, their tube well and their animals far better than any calculator. What they want from you is arithmetic they can trust and a reference they can look up quickly: how many bags of urea and DAP for 12 acres of wheat at the recommended dose, how long to run a 1 cusec tube well for 3 inches of water, what a broiler batch earned after feed and chicks, when a buffalo served in March is due. Each tool must work in local units, show the recommendation's source, and never present a dose, rate or price as fact unless it came from an official source and has a date.
 
@@ -799,4 +799,4 @@ English at the root; ten prefixed locales: `es` Spanish, `pt` Portuguese, `fr` F
 - [ ] Lighthouse CI 95 or more in all categories on home and three tool pages.
 - [ ] Legal pages, cookie policy listing every `farmcalc:` key, sponsor list on every tool.
 - [ ] Two blog posts published with verified figures.
-- [ ] Deployed to https://farmcalc.netlify.app and checked on a phone.
+- [ ] Deployed to https://toolvanta-farmcalc.netlify.app and checked on a phone.
